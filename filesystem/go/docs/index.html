@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MCP Go — interactive walkthrough</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <a class="brand-name" href="index.html">MCP Go</a>
+      <span class="brand-sub">interactive line walkthrough</span>
+    </div>
+    <nav class="pkg-nav" id="pkg-nav" aria-label="Packages"></nav>
+    <p class="hint">Hover code ↔ explanation. Click to pin.</p>
+  </header>
+
+  <section class="intro" id="intro"></section>
+
+  <nav class="file-nav" id="file-nav" aria-label="Files"></nav>
+
+  <main class="split" id="split">
+    <section class="pane code-pane" aria-label="Source">
+      <header class="pane-head">
+        <h2 id="code-title">Source</h2>
+        <span class="pane-meta" id="code-meta"></span>
+      </header>
+      <div class="pane-scroll" id="code-scroll">
+        <pre class="code" id="code"><code></code></pre>
+      </div>
+    </section>
+    <section class="pane note-pane" aria-label="Explanations">
+      <header class="pane-head">
+        <h2>Explanations</h2>
+        <span class="pane-meta" id="note-meta"></span>
+      </header>
+      <div class="pane-scroll" id="note-scroll">
+        <ol class="notes" id="notes"></ol>
+      </div>
+    </section>
+  </main>
+
+  <div class="float" id="float" hidden>
+    <div class="float-lines" id="float-lines"></div>
+    <strong id="float-title"></strong>
+    <p id="float-body"></p>
+  </div>
+
+  <script src="content.global.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
