@@ -1,0 +1,2 @@
+Hello from the MCP filesystem server.
+This file is exposed as a resource.
