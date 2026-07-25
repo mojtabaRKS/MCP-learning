@@ -1,0 +1,29 @@
+# Binaries
+filesystem-mcp
+*.exe
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local indexes
+.codegraph/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Go
+*.test
+coverage.out
+vendor/
